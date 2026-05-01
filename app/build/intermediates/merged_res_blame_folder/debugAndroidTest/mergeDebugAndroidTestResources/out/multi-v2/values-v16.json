@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.sportclub.app.test.app-mergeDebugAndroidTestResources-17:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Jose\\.gradle\\caches\\8.13\\transforms\\4c97ddaf9798f749b4c889754a16c587\\transformed\\core-1.12.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}

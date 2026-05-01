@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/item_reporte_row.xml",
+        "source": "com.sportclub.app-main-44:/layout/item_reporte_row.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_register_no_socio.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_register_no_socio.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/item_socio_carnet.xml",
+        "source": "com.sportclub.app-main-44:/layout/item_socio_carnet.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_admin_login.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_admin_login.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_gestion_carnets.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_gestion_carnets.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_admin_dashboard.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_loading.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_loading.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_crud_admin.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_crud_admin.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_reportes.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_reportes.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_register_admin.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_register_admin.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/dialog_generar_cuotas.xml",
+        "source": "com.sportclub.app-main-44:/layout/dialog_generar_cuotas.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_cobro_cuotas.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_cobro_cuotas.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/item_cuota.xml",
+        "source": "com.sportclub.app-main-44:/layout/item_cuota.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/dialog_admin_form.xml",
+        "source": "com.sportclub.app-main-44:/layout/dialog_admin_form.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_register_socio.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_register_socio.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_stripe_payment.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_stripe_payment.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/activity_main.xml",
+        "source": "com.sportclub.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sportclub.app-mergeDebugResources-41:/layout/item_admin.xml",
+        "source": "com.sportclub.app-main-44:/layout/item_admin.xml"
+    }
+]

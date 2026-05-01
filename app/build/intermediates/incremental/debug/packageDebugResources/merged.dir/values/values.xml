@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="dark_background">#141414</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="green_700">#388E3C</color>
+    <color name="navy">#001F5B</color>
+    <color name="navy_splash">#034798</color>
+    <color name="white">#FFFFFF</color>
+    <string name="action_toggle_theme">Modo oscuro/claro</string>
+    <string name="app_name">SportClubApp</string>
+    <string name="confirm_no">Cancelar</string>
+    <string name="confirm_yes">Confirmar</string>
+    <string name="error_connection">No se pudo conectar. Verificá tu conexión.</string>
+    <string name="loading">Cargando…</string>
+    <string name="nav_back">Volver</string>
+    <style name="Theme.SportClubApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/navy</item>
+        <item name="colorPrimaryVariant">@color/navy</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/green_500</item>
+        <item name="colorSecondaryVariant">@color/green_700</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/navy</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+    <style name="Theme.SportClubApp.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/navy_splash</item>
+        <item name="android:statusBarColor">@color/navy_splash</item>
+    </style>
+</resources>
